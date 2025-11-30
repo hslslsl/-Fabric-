@@ -1,0 +1,23 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+h3{
+  margin: 0;
+}
+.pl{
+    padding-right: 20px;
+}
+
+.el-button--success {
+  background-color: #8e44ad;
+  border-color: #8e44ad;
+  color: #fff;
+}
+.el-button--success:focus,
+.el-button--success:hover {
+  background-color: #9b59b6;
+  border-color: #9b59b6;
+  color: #fff;
+}
